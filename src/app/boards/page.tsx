@@ -6,6 +6,9 @@ import { createBoard, deleteBoard } from "@/actions/board";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
+export const instant = false;
+
+
 
 export default async function BoardsPage() {
     const session = await auth();

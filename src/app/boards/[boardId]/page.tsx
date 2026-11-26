@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { requireUserId } from "@/lib/session";
+export const instant = false;
+
 
 export default async function BoardPage({
     params,
